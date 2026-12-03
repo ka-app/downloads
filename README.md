@@ -1,8 +1,8 @@
 # Ka downloads
 
-Installers for [Ka](https://ka-app.github.io), a private second brain that runs entirely on your computer.
+Installers for [Ka](https://ka-app.github.io), a free and open source second brain that runs entirely on your computer.
 
-This repository holds **no source code**, only the installers attached to [Releases](https://github.com/ka-app/downloads/releases).
+This repository only holds the installers attached to [Releases](https://github.com/ka-app/downloads/releases). **The source code is at [ka-app/ka](https://github.com/ka-app/ka)** (AGPL-3.0), where the installers are built by GitHub Actions; issues and pull requests go there too.
 
 - **Download page:** https://ka-app.github.io/download.html (SHA-256 checksums and VirusTotal reports for every file)
 - **First launch help** (the beta isn't code-signed yet): https://ka-app.github.io/first-launch.html
